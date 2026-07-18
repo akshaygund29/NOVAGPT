@@ -1,2 +1,2 @@
 # NovaGPT
-A MERN based ChatGPT replica implemented from scratch using OpenAI.
+A MERN based AI Application build from scratch.
